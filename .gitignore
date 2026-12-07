@@ -1,0 +1,1 @@
+node_modules/\n.env\n*.log\nterraform/.terraform/\nterraform/*.tfstate*\nterraform/*.tfvars\n

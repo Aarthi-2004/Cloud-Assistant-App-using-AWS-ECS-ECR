@@ -1,0 +1,1 @@
+aws_region="ap-south-1"\nproject_name="cloudsphere"\ndesired_count=2\n# BEDROCK_MODEL_ID optional\n

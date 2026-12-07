@@ -1,0 +1,1 @@
+const test=require('node:test'),assert=require('node:assert/strict'),{localAnswer}=require('./src/assistant');test('EC2 help',()=>assert.match(localAnswer('What is EC2'),/Amazon EC2/));test('ECR help',()=>assert.match(localAnswer('Explain ECR'),/Amazon ECR/));test('unknown topic fallback',()=>assert.match(localAnswer('something else'),/I can help with AWS/));

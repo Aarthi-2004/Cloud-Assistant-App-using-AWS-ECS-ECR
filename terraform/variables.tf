@@ -1,0 +1,1 @@
+variable "aws_region" {type=string default="ap-south-1"} variable "project_name" {type=string default="cloudsphere"} variable "bedrock_model_id" {type=string default=""} variable "desired_count" {type=number default=2}
